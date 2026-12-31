@@ -1,6 +1,6 @@
 # SystemVerilog ALU
 
-A small, parameterized arithmetic logic unit written as an educational RTL portfolio project. The default datapath width is 8 bits.
+I built this parameterized arithmetic logic unit in SystemVerilog. The default datapath width is 8 bits, and the design is combinational.
 
 ## Operations
 
@@ -14,12 +14,12 @@ A small, parameterized arithmetic logic unit written as an educational RTL portf
 | 101 | SLT | Unsigned less-than |
 | other | NOP | Output is zero |
 
-The zero flag is asserted whenever the result is zero. The implementation is combinational and has no clock or reset.
+The zero flag is asserted whenever the result is zero. The module has no clock or reset.
 
 ## Files
 
 - alu.sv: parameterized combinational ALU
-- alu_tb.sv: self-checking simulation testbench with arithmetic, logic, flag, and reserved-opcode cases
+- alu_tb.sv: self-checking testbench for arithmetic, logic, flags, and reserved opcodes
 
 ## Run the testbench
 
@@ -31,5 +31,3 @@ vvp alu_sim
 ~~~
 
 Expected output: PASS: 10 ALU checks.
-
-This is a learning and portfolio project; it has not been synthesized or characterized for a specific FPGA or ASIC process.
